@@ -63,7 +63,7 @@ for i in range(1, 11):
 
 
 
-# Check Plindrome number
+
 numbers = [12,21, 3,14, 50]
 greates = numbers[0]
 for num in numbers:
@@ -73,3 +73,21 @@ for num in numbers:
 
 print(f'Greatest number is: {greatest}')
 
+
+
+# Check Plindrome number
+
+num = int(input("Enter a number: "))
+
+original = num
+reverse = 0
+
+while num > 0:
+    digit = num % 10
+    reverse = reverse * 10 + digit
+    num = num // 10
+
+if original == reverse:
+    print("Palindrome")
+else:
+    print("Not a palindrome")
